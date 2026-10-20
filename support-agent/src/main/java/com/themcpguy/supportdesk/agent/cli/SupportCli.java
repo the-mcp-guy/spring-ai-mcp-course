@@ -35,11 +35,6 @@ public class SupportCli implements CommandLineRunner {
 
                 try {
                     System.out.println("Agent: " + agent.chat("cli", input));
-//                    System.out.print("Agent: ");
-//                    agent.chatStream("cli", input)
-//                            .doOnNext(System.out::print)
-//                            .blockLast();
-//                    System.out.println();
                 }
                 catch (Exception e) {
                     System.err.println("Error: " + e.getMessage());
