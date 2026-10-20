@@ -5,7 +5,7 @@ import ConfirmDialog from './ConfirmDialog.jsx'
  * The chat panel.
  *
  * Nothing is behind it until Class 7 builds support-agent, so an unreachable backend is
- * reported rather than treated as an error. Progress notifications (Class 11) and
+ * reported instead of treated as an error. Progress notifications (Class 11) and
  * confirmation requests (Class 12) arrive on an SSE stream the agent opens.
  */
 export default function ChatPanel({ order, onClearOrder }) {
@@ -24,7 +24,7 @@ export default function ChatPanel({ order, onClearOrder }) {
       source = new EventSource(`/api/events?conversationId=${conversationId.current}`)
       source.onopen = () => setAgentUp(true)
       source.onerror = () => {
-        // Before Class 11 the agent has no /api/events endpoint, so the stream
+        // Before Class 11 the agent does not expose an /api/events endpoint, so the stream
         // failing does not by itself mean the agent is down. Probe with a plain
         // request: any HTTP answer, even a 404, proves the agent is running.
         const probe = new AbortController()
