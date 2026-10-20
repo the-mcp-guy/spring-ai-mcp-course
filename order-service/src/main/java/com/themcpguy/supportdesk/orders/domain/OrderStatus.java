@@ -6,7 +6,7 @@ import java.util.Set;
  * The lifecycle of an order.
  *
  * <p>Only PENDING and PROCESSING orders can be cancelled: once a parcel is with a
- * carrier, cancelling it is a returns problem rather than an order problem.
+ * carrier, cancelling it is a returns problem instead of an order problem.
  */
 public enum OrderStatus {
 

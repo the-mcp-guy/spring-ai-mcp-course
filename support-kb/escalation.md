@@ -21,7 +21,7 @@ Internal. When to stop handling something yourself.
 - The order shows a status that does not match what the customer sees in their account
 - A refund has been marked as issued but the customer has not received it after 10 working
   days
-- Anything where the data itself looks wrong rather than the outcome
+- Anything where the data itself looks wrong instead of the outcome
 
 ## Do not escalate
 
@@ -31,4 +31,4 @@ what happens next and by when, and only escalate if one of the conditions above 
 ## Out of hours
 
 Nothing is escalated out of hours except suspected fraud. Everything else waits for the
-next working day, and the customer is told that rather than left waiting.
+next working day, and the customer is told that instead of being left waiting.
