@@ -24,7 +24,7 @@ import com.themcpguy.supportdesk.orders.repository.OrderRepository;
 /**
  * Seeds the in-memory database at startup.
  *
- * <p>Everything here is derived from the index rather than generated randomly, so every
+ * <p>Everything here is derived from the index instead of generated randomly, so every
  * run produces the same 200 orders. The first three are fixed because the course quotes
  * them: ORD-10001 is Ana Ruiz's shipped keyboard order, ORD-10002 is the pending order
  * Class 12 cancels, and ORD-10003 has been delivered.
