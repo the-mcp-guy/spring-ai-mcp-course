@@ -5,6 +5,7 @@ import java.util.Map;
 import io.modelcontextprotocol.spec.McpSchema.ElicitResult.Action;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import org.springframework.ai.mcp.annotation.context.McpSyncRequestContext;
 import org.springframework.ai.mcp.annotation.context.StructuredElicitResult;
@@ -41,6 +42,7 @@ class OrderToolsContextTest {
     }
 
     @Test
+    @DisplayName("recheck_shipments reports progress and finishes with a summary")
     void shouldReportProgressAndFinishTheRecheck() {
         String summary = tools.recheckShipments(context);
 
@@ -50,6 +52,7 @@ class OrderToolsContextTest {
     }
 
     @Test
+    @DisplayName("cancel_order leaves the order pending when the user declines")
     void shouldLeaveTheOrderPendingWhenTheUserDeclines() {
         elicitReturns(new StructuredElicitResult<>(Action.DECLINE, null, Map.of()));
 
@@ -60,6 +63,7 @@ class OrderToolsContextTest {
     }
 
     @Test
+    @DisplayName("cancel_order leaves the order pending when the form comes back unconfirmed")
     void shouldLeaveTheOrderPendingWhenAcceptedWithoutConfirming() {
         elicitReturns(new StructuredElicitResult<>(Action.ACCEPT,
                 new CancellationConfirmation(false, "changed my mind"), Map.of()));
@@ -71,6 +75,7 @@ class OrderToolsContextTest {
     }
 
     @Test
+    @DisplayName("cancel_order refuses a shipped order without asking")
     void shouldRefuseAShippedOrderWithoutAsking() {
         String result = tools.cancelOrder(context, "ORD-10001");
 

@@ -1,5 +1,6 @@
 package com.themcpguy.supportdesk.orders.mcp;
 
+import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import org.springframework.ai.mcp.annotation.McpMeta;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -20,6 +21,7 @@ class OrderToolsTest {
     OrderTools tools;
 
     @Test
+    @DisplayName("get_order returns the requested order")
     void shouldReturnTheRequestedOrder() {
         Order order = tools.getOrder("ORD-10001", new McpMeta(null));
 
@@ -29,6 +31,7 @@ class OrderToolsTest {
     }
 
     @Test
+    @DisplayName("get_order explains an unknown order ID in its message")
     void shouldExplainAnUnknownOrderId() {
         assertThatThrownBy(() -> tools.getOrder("ORD-99999", new McpMeta(null)))
                 .isInstanceOf(IllegalArgumentException.class)

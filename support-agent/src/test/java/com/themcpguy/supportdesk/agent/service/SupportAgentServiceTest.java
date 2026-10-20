@@ -3,6 +3,7 @@ package com.themcpguy.supportdesk.agent.service;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import org.mockito.ArgumentCaptor;
 import org.springframework.ai.chat.messages.AssistantMessage;
@@ -38,7 +39,7 @@ class SupportAgentServiceTest {
 
         @Bean
         SyncMcpToolCallbackProvider syncMcpToolCallbackProvider() {
-            return new SyncMcpToolCallbackProvider(List.of());
+            return SyncMcpToolCallbackProvider.builder().mcpClients(List.of()).build();
         }
 
         // @Primary because the Anthropic starter autoconfigures its own ChatModel,
@@ -68,6 +69,7 @@ class SupportAgentServiceTest {
     }
 
     @Test
+    @DisplayName("chat sends the user's question to the model")
     void shouldSendTheQuestionToTheModel() {
         given(chatModel.call(any(Prompt.class)))
                 .willReturn(new ChatResponse(List.of(new Generation(new AssistantMessage("ok")))));
@@ -83,6 +85,7 @@ class SupportAgentServiceTest {
     }
 
     @Test
+    @DisplayName("chatWithPolicy attaches the returns policy to the system prompt")
     void shouldAttachTheReturnsPolicyToTheSystemPrompt() {
         given(resources.read("policy://returns")).willReturn("RETURNS POLICY BODY");
         given(chatModel.call(any(Prompt.class)))
