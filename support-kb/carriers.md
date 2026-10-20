@@ -29,7 +29,7 @@ Internal. How to deal with each carrier when something has gone wrong.
 
 - **Claims window:** 28 days. The shortest of the four, and the one most often missed.
 - DPD gives a one-hour delivery slot on the morning of delivery. A customer asking to
-  change the slot should be sent to DPD's own page rather than handled by us.
+  change the slot should be sent to DPD's own page instead of handled by us.
 
 ## Choosing not to claim
 

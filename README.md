@@ -33,7 +33,7 @@ on themcpguy.com.
 `order-service` is an ordinary Spring Boot application: JPA entities, Spring Data
 repositories, a business service, a REST controller, and seed data for 200 orders across
 42 customers. None of it is taught in the course. It is here so the classes can spend their
-time on MCP rather than on Spring Boot.
+time on MCP instead of on Spring Boot.
 
 ```
 order-service/          the application. MCP is added to it from Class 2.
@@ -110,7 +110,7 @@ Registered completions: 1
 ```
 
 The resource template is counted separately from the two fixed resources, so it is listed
-by `resources/templates/list` rather than `resources/list`.
+by `resources/templates/list` instead of `resources/list`.
 
 ## Running the agent
 
@@ -191,7 +191,7 @@ never refunded. What did our process say at the time?
 ```
 
 and the model calls `get_order`, sees an order from November 2023, and reads the refund
-process from the archive rather than from the current notes: the system prompt tells it
+process from the archive instead of from the current notes: the system prompt tells it
 to pick the source by the order's date, and to say which rules it is quoting.
 
 Since Class 11 a long tool call reports while it runs. Ask
@@ -293,7 +293,7 @@ Four orders are fixed because the course quotes them:
 
 `ORD-10004` was delivered in November 2023 with Parcelforce, a carrier only the
 archived notes cover, so Class 10 has an order that predates the 2024 policy change.
-The other 196 are generated from the index rather than randomly, so every run produces
+The other 196 are generated from the index instead of randomly, so every run produces
 the same data. The spread is 87 shipped, 50 delivered, 30 pending, 25 processing and
 8 cancelled.
 
@@ -317,5 +317,5 @@ the command line for a single run:
 npm run dev -- --port 5174
 ```
 
-Nothing in the backend refers to the frontend port, so this needs no other change. Open
+Nothing in the backend refers to the frontend port, so this is the only change needed. Open
 the new port instead of 5173.
