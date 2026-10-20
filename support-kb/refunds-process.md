@@ -2,8 +2,8 @@
 
 Internal. The steps for issuing a refund, in order.
 
-1. **Check the order status.** A PENDING or PROCESSING order should be cancelled rather
-   than refunded. Cancelling stops the shipment and refunds automatically, which is faster
+1. **Check the order status.** A PENDING or PROCESSING order should be cancelled instead
+   of refunded. Cancelling stops the shipment and refunds automatically, which is faster
    and does not need a return.
 2. **Check the returns window.** 30 days from delivery, 60 for Gold tier. Outside the
    window, a refund needs a team lead.
@@ -19,7 +19,7 @@ Internal. The steps for issuing a refund, in order.
 
 ## Partial refunds
 
-Refund by line rather than by order. A three-item order with one damaged item is one line
+Refund by line instead of by order. A three-item order with one damaged item is one line
 refunded, not a third of the total.
 
 ## What not to do
