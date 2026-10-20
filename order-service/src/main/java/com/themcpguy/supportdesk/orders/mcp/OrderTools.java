@@ -44,7 +44,7 @@ public class OrderTools {
             description = """
             List every order belonging to one customer, newest first.
             Customer IDs look like CUST-42.
-            Returns an empty list if the customer has no orders.
+            Returns an empty list when the customer has none on file.
             """,
             annotations = @McpTool.McpAnnotations(
                     readOnlyHint = true,
