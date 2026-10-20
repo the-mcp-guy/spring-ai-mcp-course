@@ -20,7 +20,7 @@ on themcpguy.com.
 `order-service` is an ordinary Spring Boot application: JPA entities, Spring Data
 repositories, a business service, a REST controller, and seed data for 200 orders across
 42 customers. None of it is taught in the course. It is here so the classes can spend their
-time on MCP rather than on Spring Boot.
+time on MCP instead of on Spring Boot.
 
 ```
 order-service/          the application. MCP is added to it from Class 2.
@@ -89,7 +89,7 @@ Registered completions: 1
 ```
 
 The resource template is counted separately from the two fixed resources, so it is listed
-by `resources/templates/list` rather than `resources/list`.
+by `resources/templates/list` instead of `resources/list`.
 
 ## Running the agent
 
@@ -170,5 +170,5 @@ the command line for a single run:
 npm run dev -- --port 5174
 ```
 
-Nothing in the backend refers to the frontend port, so this needs no other change. Open
+Nothing in the backend refers to the frontend port, so this is the only change needed. Open
 the new port instead of 5173.
