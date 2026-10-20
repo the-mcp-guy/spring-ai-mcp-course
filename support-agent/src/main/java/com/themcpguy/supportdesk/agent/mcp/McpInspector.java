@@ -6,6 +6,7 @@ import java.util.Map;
 import io.modelcontextprotocol.client.McpSyncClient;
 import io.modelcontextprotocol.spec.McpSchema.CallToolRequest;
 import io.modelcontextprotocol.spec.McpSchema.CallToolResult;
+import io.modelcontextprotocol.spec.McpSchema.TextContent;
 
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.stereotype.Component;
@@ -46,5 +47,8 @@ public class McpInspector implements CommandLineRunner {
                         .build());
 
         System.out.println(result.content());
+
+        TextContent block = (TextContent) result.content().getFirst();
+        System.out.println(block.text());
     }
 }
