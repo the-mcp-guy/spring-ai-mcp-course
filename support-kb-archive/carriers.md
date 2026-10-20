@@ -23,5 +23,5 @@ carrier accounts, and the claims windows below have long expired.
 ## What to do with an order from this period
 
 Nothing can be claimed and nothing can be traced. If a customer contacts us about an order
-this old, treat it as a goodwill decision rather than a carrier problem, and escalate
+this old, treat it as a goodwill decision instead of a carrier problem, and escalate
 anything over €50 to a team lead.
