@@ -17,7 +17,7 @@ import com.themcpguy.supportdesk.orders.repository.OrderRepository;
  * Everything the application knows how to do with an order.
  *
  * <p>This class is not changed by any class in the course. The MCP layer added from
- * Class 2 onwards describes what is already here rather than reimplementing it.
+ * Class 2 onwards describes what is already here instead of reimplementing it.
  */
 @Service
 @Transactional(readOnly = true)
