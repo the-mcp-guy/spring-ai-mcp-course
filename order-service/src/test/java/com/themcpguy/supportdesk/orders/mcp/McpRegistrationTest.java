@@ -7,6 +7,7 @@ import java.util.stream.Collectors;
 
 import io.modelcontextprotocol.server.McpServerFeatures.SyncToolSpecification;
 
+import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -21,6 +22,7 @@ class McpRegistrationTest {
     ObjectProvider<List<SyncToolSpecification>> toolSpecs;
 
     @Test
+    @DisplayName("the scanner registers all six tools")
     void shouldRegisterEveryTool() {
         Set<String> names = toolSpecs.getObject().stream()
                 .map(spec -> spec.tool().name())
@@ -32,6 +34,7 @@ class McpRegistrationTest {
     }
 
     @Test
+    @DisplayName("cancel_order is marked destructive and not read-only")
     void shouldMarkCancelOrderAsDestructive() {
         var annotations = tool("cancel_order").tool().annotations();
 
@@ -40,11 +43,13 @@ class McpRegistrationTest {
     }
 
     @Test
+    @DisplayName("get_order declares only the orderId parameter")
     void shouldDeclareOnlyTheOrderIdParameter() {
         assertThat(properties("get_order")).containsOnlyKeys("orderId");
     }
 
     @Test
+    @DisplayName("the request context stays out of the input schema")
     void shouldKeepTheRequestContextOutOfTheSchema() {
         // recheck_shipments takes only an McpSyncRequestContext.
         assertThat(properties("recheck_shipments")).isEmpty();

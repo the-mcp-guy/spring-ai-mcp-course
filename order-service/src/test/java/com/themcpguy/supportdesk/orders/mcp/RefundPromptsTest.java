@@ -6,6 +6,7 @@ import io.modelcontextprotocol.spec.McpSchema.PromptMessage;
 import io.modelcontextprotocol.spec.McpSchema.Role;
 import io.modelcontextprotocol.spec.McpSchema.TextContent;
 
+import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
@@ -21,6 +22,7 @@ class RefundPromptsTest {
     RefundPrompts prompts;
 
     @Test
+    @DisplayName("draft_refund_email puts the customer details in a user message")
     void shouldPutTheCustomerDetailsInTheRefundPrompt() {
         List<PromptMessage> messages = prompts.draftRefundEmail("ORD-10001", "arrived damaged");
 
