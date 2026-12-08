@@ -156,7 +156,7 @@ three connections. The agent reaches the order service over HTTP, and it starts 
 reference filesystem server from npm twice, as child processes it talks to over stdio:
 once for `support-kb/`, the current notes, and once for `support-kb-archive/`, the
 notes as they stood before 2024. Nothing gets installed for that:
-`npx -y @modelcontextprotocol/server-filesystem <directory>` fetches the server on
+`npx -y @modelcontextprotocol/server-filesystem@1.0.0 <directory>` fetches the server on
 first use and hands it the one directory it may touch. The connections are declared in
 `support-agent/src/main/resources/application.yaml`, and their relative paths resolve
 at the repository root because the parent `pom.xml` pins the Spring Boot plugin's
@@ -169,7 +169,7 @@ after its connection, `knowledge_base_read_text_file` against
 `knowledge_base_archive_read_text_file`, and leaves the order-service tools unprefixed.
 `ReadOnlyKnowledgeBaseFilter` then drops every file tool that can change the notes,
 keeping three read-only tools per connection. The inspector prints the per-connection
-listings as before, with `secure-filesystem-server 0.2.0` now appearing twice, and
+listings as before, with `secure-filesystem-server 1.0.0` now appearing twice, and
 closes with the result of both:
 
 ```
