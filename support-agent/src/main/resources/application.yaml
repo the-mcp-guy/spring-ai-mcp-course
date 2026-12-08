@@ -37,7 +37,7 @@ spring:
               command: npx
               args:
                 - -y
-                - "@modelcontextprotocol/server-filesystem"
+                - "@modelcontextprotocol/server-filesystem@1.0.0"
                 - ./support-kb
 server:
   port: 8081

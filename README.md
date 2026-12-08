@@ -120,7 +120,7 @@ On startup it prints what every connected server offers, and since this class th
 two. The agent still reaches the order service over HTTP, and it now also starts the
 reference filesystem server from npm as a child process and talks to it over stdio, its
 standard input and output. Nothing gets installed for that:
-`npx -y @modelcontextprotocol/server-filesystem ./support-kb` fetches the server on
+`npx -y @modelcontextprotocol/server-filesystem@1.0.0 ./support-kb` fetches the server on
 first use and hands it the one directory it may touch. The connection is declared in
 `support-agent/src/main/resources/application.yaml` next to the HTTP one, and its
 relative path resolves at the repository root because the parent `pom.xml` pins the
@@ -128,7 +128,7 @@ Spring Boot plugin's working directory there. On Windows `npx` needs a `cmd.exe 
 wrapper; the lesson shows the variant.
 
 ```
-Connected to secure-filesystem-server 0.2.0
+Connected to secure-filesystem-server 1.0.0
   tool     read_file
   tool     read_text_file
   ... twelve more file tools ...
